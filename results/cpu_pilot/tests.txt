@@ -1,0 +1,12 @@
+test_conflict_removed (test_data.DataTests.test_conflict_removed) ... ok
+test_metrics (test_data.DataTests.test_metrics) ... ok
+test_normalized_hash (test_data.DataTests.test_normalized_hash) ... ok
+test_sampling (test_data.DataTests.test_sampling) ... ok
+test_label_ids (test_protocol.ProtocolTests.test_label_ids) ... ok
+test_prompt_preserves_suffix (test_protocol.ProtocolTests.test_prompt_preserves_suffix) ... ok
+test_unmatched_runs_rejected (test_protocol.ProtocolTests.test_unmatched_runs_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.742s
+
+OK

@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+*.safetensors
+*.bin
+.env
+
+# Small trained PEFT adapters are intentionally versioned.
+!artifacts/*/adapter_model.safetensors
